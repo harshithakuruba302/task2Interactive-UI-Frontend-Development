@@ -1,0 +1,62 @@
+📖 Description
+
+This project is a Responsive Login and Registration User Interface developed as part of the 60-Day Full Stack Web Development Internship. The main goal of this task is to design a user-friendly and interactive frontend interface using modern web technologies.
+
+🚀 Features
+
+🔐 Login Form with validation
+
+📝 Registration Form with password confirmation
+
+👁️ Show/Hide password functionality
+
+⚡ JavaScript form validation
+
+🎨 Attractive UI using Bootstrap
+
+📱 Fully responsive design (mobile-friendly)
+
+✨ Smooth animations and transitions
+
+🛠️ Technologies Used
+
+HTML5
+
+CSS3
+
+JavaScript
+
+Bootstrap 5
+
+📁 Project Structure
+task2/
+ ├── index.html
+ ├── style.css
+ ├── script.js
+💡 What I Learned
+
+Building responsive layouts using Bootstrap
+
+Creating interactive forms with JavaScript
+
+Implementing client-side validation
+
+Designing clean and user-friendly UI
+
+Improving frontend development skills
+
+🌐 Live Demo
+
+👉 [Add your GitHub Pages link here]
+
+📂 GitHub Repository
+
+👉 [Add your repository link here]
+
+🎥 Demo Video
+
+👉 [Add your LinkedIn video link here]
+
+🙌 Acknowledgement
+
+This project is developed as part of the internship program at ApexPlanet Software Pvt. Ltd.
